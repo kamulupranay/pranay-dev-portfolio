@@ -6,8 +6,8 @@ export const portfolioConfig = {
   name: "KAMULU PRANAY",
   title: "Senior Frontend Developer",
   subtitle: "Angular | TypeScript | JavaScript | RxJS | NgRx",
-  experience: "5.0 Years",
-  location: "Pan India | Open to Relocate",
+  experience: "5.6 Years",
+  location: "Hyderabad, Bengaluru, Chennai and Pune",
   availability: "Immediate Joiner",
   email: "kamulupranay@gmail.com",
   phone: "+919700981212",
@@ -19,7 +19,7 @@ export const portfolioConfig = {
   resumePath: "assets/resume/Kamulu-Pranay-Resume.docx",
 };
 export const stats = [
-  ["5.0", "Years Experience"],
+  ["5.6", "Years Experience"],
   ["3", "Production Angular SPAs"],
   ["10+", "Reusable UI Components"],
   ["100+", "UI Defects Resolved"],
@@ -30,7 +30,7 @@ export const stats = [
 export const skillGroups: SkillGroup[] = [
   {
     title: "Frameworks",
-    items: ["Angular v5–v21", "RxJS", "NgRx", "Angular Signals"],
+    items: ["Angular v5–v18+", "RxJS", "NgRx", "Angular Signals", "React JS", "Redux"],
   },
   {
     title: "Languages",
@@ -75,17 +75,13 @@ export const skillGroups: SkillGroup[] = [
   {
     title: "AI-Assisted Development",
     items: ["Cursor.ai", "Claude.ai", "GitHub Copilot", "ChatGPT Codex"],
-  },
-  {
-    title: "Currently Learning",
-    items: ["ReactJS", "Components", "Hooks", "REST API Integration"],
-  },
+  }
 ];
 export const experiences: Experience[] = [
   {
     role: "Senior Frontend Developer – Frontend",
     company: "Techroid Solutions Pvt. Ltd.",
-    period: "Apr 2026 – Present",
+    period: "Apr 2026 – Nov 2026",
     project: "TOOTRiS – Child Care Management & Enrollment Platform",
     highlights: [
       "Developed and maintained responsive Angular applications for a child-care marketplace supporting Family and Provider workflows including provider search, profiles, enrollment, scheduling, communication and payment-related features.",
@@ -138,7 +134,7 @@ export const experiences: Experience[] = [
   {
     role: "UI Developer",
     company: "Maxis Software Pvt. Ltd.",
-    period: "Jan 2020 – May 2022",
+    period: "July 2020 – May 2022",
     project: "Admire Admin, Core Plus Admin, Josh Admin Template",
     highlights: [
       "Contributed to 3 premium ThemeForest admin templates using HTML5, CSS3, SASS, Bootstrap, JavaScript, jQuery and Angular 8.",
